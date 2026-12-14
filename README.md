@@ -2,12 +2,12 @@
 
 # The Product Photo Prompt Formula
 
-> FORMULA (swap 2 slots): "Studio e-commerce photo, [PRODUCT: material/color+item], [DETAIL: one selling feature], centered, [BACKGROUND: seamless warm-white cyclorama], [ANGLE: 45° three-quarter hero], [LENS: 85mm f/8, tack-sharp], [LIGHTING: big softbox upper-left, bounce card right, soft shadow below], [STYLE: photorealistic premium catalog, true color, clean reflections], square crop, airy margins, no text/hands/props/clutter/distortion."
-> EXAMPLE: "Studio e-commerce photo, amber-glass serum dropper bottle, dropper raised, clear droplet falling, centered, seamless warm-white cyclorama, 45° three-quarter hero, 85mm f/8 tack-sharp, big softbox upper-left, bounce card right, soft shadow below, photorealistic catalog, true color, square crop, no text/hands/props."
+> FORMULA (swap PRODUCT+DETAIL only): "E-commerce photo, [PRODUCT: material+color+item], [DETAIL: visible selling feature], centered, fully visible, [BACKGROUND: seamless warm-white], [ANGLE: 45° three-quarter hero], [LENS: 85mm f/8, sharp], [LIGHTING: softbox top-left, bounce right, soft shadow], [STYLE: photorealistic catalog, true color, label legible], square, 15% margins, no text/hands/props/clutter/distortion."
+> EXAMPLE: "E-commerce photo, 30ml amber-glass serum dropper bottle, dropper raised, one droplet falling, centered, fully visible, seamless warm-white cyclorama, 45° three-quarter hero, 85mm f/8 sharp, softbox top-left, bounce right, soft shadow, photorealistic catalog, true color, label legible, square, 15% margins, no text/hands/props/clutter."
 
 ## Why
 
-Every photographic decision is locked as a labelled slot with a shootable default — background, angle, lens, lighting, and style — so a seller swaps only the product and its selling detail, then pastes the prompt into an image tool. The filled serum-bottle example resolves every slot into one concrete scene, proving the template works without rewriting. Square crop, airy margins, and explicit negatives (no text, hands, props, clutter, distortion) keep the result catalog-ready.
+Every photographic decision is locked as a labelled slot with a shootable default — background, angle, lens, lighting, and style — so a seller swaps only PRODUCT and DETAIL, then pastes the prompt into an image tool. The filled 30ml serum-bottle example resolves every slot into one concrete scene, proving the template works without rewriting. Fully-visible framing, a legible label, square format with quantified 15% margins, and explicit negatives (no text, hands, props, clutter, distortion) keep the result catalog-ready.
 
 ## Run
 
